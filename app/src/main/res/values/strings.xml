@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">K7 Deck</string>
+    <string name="cd_cassette_deck">Fita cassete 3D em reprodução</string>
+    <string name="cd_vu_meter">Medidor analógico de VU estéreo</string>
+    <string name="cd_play_pause">Reproduzir ou pausar</string>
+    <string name="cd_previous">Rebobinar ou faixa anterior</string>
+    <string name="cd_next">Próxima faixa</string>
+    <string name="cd_library">Abrir biblioteca e ajustes de fita</string>
+    <string name="cd_side_switch">Alternar entre Lado A e Lado B da fita</string>
+    <string name="cd_amazon_connect">Conectar Amazon Music</string>
+    <string name="cd_album_cover">Capa do álbum no adesivo da fita</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "K7 Deck",
+  "description": "Reprodutor analógico 3D isométrico com Lado A preto, Lado B transparente, iluminação vermelho escuro, som de fita cassete e integração híbrida com Amazon Music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
